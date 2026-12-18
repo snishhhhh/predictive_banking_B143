@@ -1,0 +1,7 @@
+# Serving only. No training library appears here, and CI proves it by
+# building the image from this file alone and calling the API.
+fastapi==0.168.3
+uvicorn==0.54.0
+pydantic==2.13.5
+numpy==2.5.3
+prometheus-client==0.27.0

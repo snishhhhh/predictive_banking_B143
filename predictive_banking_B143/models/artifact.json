@@ -1,0 +1,239 @@
+{
+  "artifact_id": "667cd4d0a9cd",
+  "created_at": "2026-12-18T02:36:11+00:00",
+  "model": "logistic_regression",
+  "selected_config": {
+    "feature_set": "full",
+    "C": 0.1,
+    "class_weight": null
+  },
+  "threshold": 0.1,
+  "threshold_rule": "contact_cost / subscription_value",
+  "intercept": -0.926095082762592,
+  "coefficients": [
+    -0.03564517145987639,
+    0.06069991691163499,
+    0.08594740131226777,
+    -0.141614389740941,
+    -0.1497632840350564,
+    0.004947420048037493,
+    -0.04574824106700791,
+    -0.09891156993471885,
+    -0.11167009230513382,
+    -0.29825460485307814,
+    -0.0987490027040334,
+    0.3607170931798451,
+    -0.03905020357193558,
+    -0.12643586111667726,
+    0.031674340412849375,
+    -0.08087902342865758,
+    -0.022371761761609883,
+    0.10747058332015516,
+    -0.011731024275400868,
+    -0.3604772092897078,
+    -0.05000011026489318,
+    -0.13475396069551668,
+    -0.11905415673603621,
+    0.08101863914404715,
+    -0.24941886554249068,
+    -0.2720126249890075,
+    -0.15019571884099,
+    -0.03658832465628459,
+    -0.38562001917371097,
+    -0.09680954845010384,
+    -0.3253987953798955,
+    0.3284342651484436,
+    -0.004882286446113011,
+    -0.7457603225323186,
+    0.40435352184602336,
+    -0.9794708892642292,
+    -0.027238615134963746,
+    -0.051064019747212995,
+    -1.3473971550728856,
+    -0.7255823832020619,
+    -0.036440912209907264,
+    1.4548046044240392,
+    -0.18763402390767403,
+    -0.7708100119494726,
+    1.8442715403883403,
+    -0.6093604303631647,
+    -0.419761162552527,
+    1.0039999200205916,
+    -0.39708667093494543
+  ],
+  "feature_names": [
+    "age",
+    "balance",
+    "day",
+    "campaign",
+    "pdays",
+    "previous",
+    "job=admin.",
+    "job=blue-collar",
+    "job=entrepreneur",
+    "job=housemaid",
+    "job=management",
+    "job=retired",
+    "job=self-employed",
+    "job=services",
+    "job=student",
+    "job=technician",
+    "job=unemployed",
+    "job=unknown",
+    "marital=divorced",
+    "marital=married",
+    "marital=single",
+    "education=primary",
+    "education=secondary",
+    "education=tertiary",
+    "education=unknown",
+    "default=no",
+    "default=yes",
+    "housing=no",
+    "housing=yes",
+    "loan=no",
+    "loan=yes",
+    "contact=cellular",
+    "contact=telephone",
+    "contact=unknown",
+    "month=apr",
+    "month=aug",
+    "month=dec",
+    "month=feb",
+    "month=jan",
+    "month=jul",
+    "month=jun",
+    "month=mar",
+    "month=may",
+    "month=nov",
+    "month=oct",
+    "poutcome=failure",
+    "poutcome=other",
+    "poutcome=success",
+    "poutcome=unknown"
+  ],
+  "spec": {
+    "feature_set": "full",
+    "numeric": [
+      "age",
+      "balance",
+      "day",
+      "campaign",
+      "pdays",
+      "previous"
+    ],
+    "categorical": [
+      "job",
+      "marital",
+      "education",
+      "default",
+      "housing",
+      "loan",
+      "contact",
+      "month",
+      "poutcome"
+    ],
+    "mean": {
+      "age": 40.68494565357705,
+      "balance": 1266.9545607105053,
+      "day": 15.982108279761444,
+      "campaign": 2.9044742209485452,
+      "pdays": 30.469418841814473,
+      "previous": 0.3956316319417551
+    },
+    "scale": {
+      "age": 9.601757480935808,
+      "balance": 2860.1753838255936,
+      "day": 8.276968808810157,
+      "campaign": 3.2732136379438725,
+      "pdays": 89.0617828391462,
+      "previous": 2.125908820752654
+    },
+    "vocab": {
+      "job": [
+        "admin.",
+        "blue-collar",
+        "entrepreneur",
+        "housemaid",
+        "management",
+        "retired",
+        "self-employed",
+        "services",
+        "student",
+        "technician",
+        "unemployed",
+        "unknown"
+      ],
+      "marital": [
+        "divorced",
+        "married",
+        "single"
+      ],
+      "education": [
+        "primary",
+        "secondary",
+        "tertiary",
+        "unknown"
+      ],
+      "default": [
+        "no",
+        "yes"
+      ],
+      "housing": [
+        "no",
+        "yes"
+      ],
+      "loan": [
+        "no",
+        "yes"
+      ],
+      "contact": [
+        "cellular",
+        "telephone",
+        "unknown"
+      ],
+      "month": [
+        "apr",
+        "aug",
+        "dec",
+        "feb",
+        "jan",
+        "jul",
+        "jun",
+        "mar",
+        "may",
+        "nov",
+        "oct"
+      ],
+      "poutcome": [
+        "failure",
+        "other",
+        "success",
+        "unknown"
+      ]
+    }
+  },
+  "training_window": {
+    "start": "2008-05-05",
+    "end": "2009-05-15",
+    "rows": 38733,
+    "base_rate": 0.068469
+  },
+  "economics": {
+    "contact_cost": 8.0,
+    "subscription_value": 80.0
+  },
+  "metrics": {
+    "test_lift": 1.2897,
+    "test_pr_auc": 0.525
+  },
+  "reproducibility": {
+    "claim": "identical given these pinned versions",
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1"
+    }
+  }
+}

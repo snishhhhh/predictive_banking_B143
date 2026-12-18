@@ -1,0 +1,6 @@
+# Test and lint only. Installed on top of the other two.
+-r requirements-train.txt
+-r requirements-serve.txt
+pytest==9.1.1
+httpx==0.29.0
+ruff==0.17.8

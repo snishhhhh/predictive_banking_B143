@@ -1,0 +1,536 @@
+{
+  "artifact_id": "667cd4d0a9cd",
+  "threshold": 0.1,
+  "drift_series": [
+    {
+      "month": "2008-05",
+      "partition": "train",
+      "rows": 7957,
+      "base_rate_pct": 3.24
+    },
+    {
+      "month": "2008-06",
+      "partition": "train",
+      "rows": 4486,
+      "base_rate_pct": 4.48
+    },
+    {
+      "month": "2008-07",
+      "partition": "train",
+      "rows": 6380,
+      "base_rate_pct": 6.02
+    },
+    {
+      "month": "2008-08",
+      "partition": "train",
+      "rows": 5215,
+      "base_rate_pct": 5.52
+    },
+    {
+      "month": "2008-10",
+      "partition": "train",
+      "rows": 80,
+      "base_rate_pct": 61.25
+    },
+    {
+      "month": "2008-11",
+      "partition": "train",
+      "rows": 3598,
+      "base_rate_pct": 6.11
+    },
+    {
+      "month": "2008-12",
+      "partition": "train",
+      "rows": 13,
+      "base_rate_pct": 7.69
+    },
+    {
+      "month": "2009-01",
+      "partition": "train",
+      "rows": 1176,
+      "base_rate_pct": 3.23
+    },
+    {
+      "month": "2009-02",
+      "partition": "train",
+      "rows": 2296,
+      "base_rate_pct": 11.11
+    },
+    {
+      "month": "2009-03",
+      "partition": "train",
+      "rows": 258,
+      "base_rate_pct": 48.45
+    },
+    {
+      "month": "2009-04",
+      "partition": "train",
+      "rows": 212,
+      "base_rate_pct": 12.26
+    },
+    {
+      "month": "2009-04",
+      "partition": "validation",
+      "rows": 2506,
+      "base_rate_pct": 16.96
+    },
+    {
+      "month": "2009-05",
+      "partition": "validation",
+      "rows": 4556,
+      "base_rate_pct": 8.38
+    },
+    {
+      "month": "2009-05",
+      "partition": "test",
+      "rows": 1019,
+      "base_rate_pct": 14.82
+    },
+    {
+      "month": "2009-06",
+      "partition": "test",
+      "rows": 642,
+      "base_rate_pct": 37.54
+    },
+    {
+      "month": "2009-07",
+      "partition": "test",
+      "rows": 207,
+      "base_rate_pct": 36.71
+    },
+    {
+      "month": "2009-08",
+      "partition": "test",
+      "rows": 772,
+      "base_rate_pct": 34.2
+    },
+    {
+      "month": "2009-09",
+      "partition": "test",
+      "rows": 282,
+      "base_rate_pct": 43.62
+    },
+    {
+      "month": "2009-10",
+      "partition": "test",
+      "rows": 438,
+      "base_rate_pct": 42.01
+    },
+    {
+      "month": "2009-11",
+      "partition": "test",
+      "rows": 297,
+      "base_rate_pct": 49.49
+    },
+    {
+      "month": "2009-12",
+      "partition": "test",
+      "rows": 201,
+      "base_rate_pct": 49.25
+    },
+    {
+      "month": "2010-01",
+      "partition": "test",
+      "rows": 227,
+      "base_rate_pct": 45.81
+    },
+    {
+      "month": "2010-02",
+      "partition": "test",
+      "rows": 353,
+      "base_rate_pct": 52.69
+    },
+    {
+      "month": "2010-03",
+      "partition": "test",
+      "rows": 219,
+      "base_rate_pct": 56.16
+    },
+    {
+      "month": "2010-04",
+      "partition": "test",
+      "rows": 214,
+      "base_rate_pct": 58.88
+    },
+    {
+      "month": "2010-05",
+      "partition": "test",
+      "rows": 234,
+      "base_rate_pct": 57.26
+    },
+    {
+      "month": "2010-06",
+      "partition": "test",
+      "rows": 213,
+      "base_rate_pct": 48.83
+    },
+    {
+      "month": "2010-07",
+      "partition": "test",
+      "rows": 308,
+      "base_rate_pct": 54.22
+    },
+    {
+      "month": "2010-08",
+      "partition": "test",
+      "rows": 260,
+      "base_rate_pct": 52.31
+    },
+    {
+      "month": "2010-09",
+      "partition": "test",
+      "rows": 297,
+      "base_rate_pct": 49.16
+    },
+    {
+      "month": "2010-10",
+      "partition": "test",
+      "rows": 220,
+      "base_rate_pct": 40.91
+    },
+    {
+      "month": "2010-11",
+      "partition": "test",
+      "rows": 75,
+      "base_rate_pct": 48.0
+    }
+  ],
+  "split_comparison": [
+    {
+      "split": "random",
+      "model": "logistic_regression",
+      "test_rows": 6478,
+      "base_rate_pct": 11.7,
+      "pr_auc": 0.3773,
+      "lift": 3.2247,
+      "roc_auc": 0.7567
+    },
+    {
+      "split": "random",
+      "model": "random_forest",
+      "test_rows": 6478,
+      "base_rate_pct": 11.7,
+      "pr_auc": 0.4202,
+      "lift": 3.5911,
+      "roc_auc": 0.7845
+    },
+    {
+      "split": "random",
+      "model": "heuristic_baseline",
+      "test_rows": 6478,
+      "base_rate_pct": 11.7,
+      "pr_auc": 0.2464,
+      "lift": 2.1062,
+      "roc_auc": 0.6147
+    },
+    {
+      "split": "time",
+      "model": "logistic_regression",
+      "test_rows": 6478,
+      "base_rate_pct": 40.71,
+      "pr_auc": 0.5162,
+      "lift": 1.2681,
+      "roc_auc": 0.6234
+    },
+    {
+      "split": "time",
+      "model": "random_forest",
+      "test_rows": 6478,
+      "base_rate_pct": 40.71,
+      "pr_auc": 0.4864,
+      "lift": 1.195,
+      "roc_auc": 0.6176
+    },
+    {
+      "split": "time",
+      "model": "heuristic_baseline",
+      "test_rows": 6478,
+      "base_rate_pct": 40.71,
+      "pr_auc": 0.5488,
+      "lift": 1.3481,
+      "roc_auc": 0.6168
+    }
+  ],
+  "model_comparison": {
+    "per_model": {
+      "logistic_regression": {
+        "lift": 1.2897,
+        "pr_auc": 0.525,
+        "roc_auc": 0.6282,
+        "threshold": 0.1
+      },
+      "random_forest": {
+        "lift": 1.195,
+        "pr_auc": 0.4864,
+        "roc_auc": 0.6176,
+        "threshold": 0.1
+      },
+      "heuristic_baseline": {
+        "lift": 1.3481,
+        "pr_auc": 0.5488,
+        "roc_auc": 0.6168,
+        "threshold": 0.1
+      }
+    },
+    "paired_comparisons": [
+      {
+        "a": "logistic_regression",
+        "b": "random_forest",
+        "mcnemar": {
+          "n01": 983,
+          "n10": 845,
+          "discordant": 1828,
+          "statistic": 10.267505470459518,
+          "p_value": 0.001353937428499191,
+          "method": "chi-square with continuity correction"
+        },
+        "paired_bootstrap_lift_diff": {
+          "observed_diff": 0.0947,
+          "ci_low": 0.059,
+          "ci_high": 0.1297,
+          "alpha": 0.05,
+          "n_boot": 2000,
+          "resamples_used": 2000,
+          "excludes_zero": true
+        }
+      },
+      {
+        "a": "logistic_regression",
+        "b": "heuristic_baseline",
+        "mcnemar": {
+          "n01": 1588,
+          "n10": 1667,
+          "discordant": 3255,
+          "statistic": 1.8691244239631337,
+          "p_value": 0.17157539400727367,
+          "method": "chi-square with continuity correction"
+        },
+        "paired_bootstrap_lift_diff": {
+          "observed_diff": -0.0584,
+          "ci_low": -0.0997,
+          "ci_high": -0.0128,
+          "alpha": 0.05,
+          "n_boot": 2000,
+          "resamples_used": 2000,
+          "excludes_zero": true
+        }
+      }
+    ]
+  },
+  "slices": {
+    "age_band": [
+      {
+        "group": "31-40",
+        "rows": 2028,
+        "base_rate_pct": 37.62,
+        "reportable": true,
+        "lift": 1.3554,
+        "recall": 0.6907
+      },
+      {
+        "group": "<=30",
+        "rows": 1629,
+        "base_rate_pct": 38.98,
+        "reportable": true,
+        "lift": 1.3629,
+        "recall": 0.7638
+      },
+      {
+        "group": "41-50",
+        "rows": 955,
+        "base_rate_pct": 44.29,
+        "reportable": true,
+        "lift": 1.26,
+        "recall": 0.6147
+      },
+      {
+        "group": "60+",
+        "rows": 954,
+        "base_rate_pct": 43.08,
+        "reportable": true,
+        "lift": 1.2049,
+        "recall": 0.7348
+      },
+      {
+        "group": "51-60",
+        "rows": 912,
+        "base_rate_pct": 44.41,
+        "reportable": true,
+        "lift": 1.2362,
+        "recall": 0.6543
+      }
+    ],
+    "job": [
+      {
+        "group": "management",
+        "rows": 1562,
+        "base_rate_pct": 43.66,
+        "reportable": true,
+        "lift": 1.2812,
+        "recall": 0.7214
+      },
+      {
+        "group": "technician",
+        "rows": 967,
+        "base_rate_pct": 41.05,
+        "reportable": true,
+        "lift": 1.2729,
+        "recall": 0.6826
+      },
+      {
+        "group": "admin.",
+        "rows": 879,
+        "base_rate_pct": 36.29,
+        "reportable": true,
+        "lift": 1.2401,
+        "recall": 0.6614
+      },
+      {
+        "group": "retired",
+        "rows": 856,
+        "base_rate_pct": 43.34,
+        "reportable": true,
+        "lift": 1.1652,
+        "recall": 0.7817
+      },
+      {
+        "group": "blue-collar",
+        "rows": 600,
+        "base_rate_pct": 34.17,
+        "reportable": true,
+        "lift": 1.498,
+        "recall": 0.6
+      },
+      {
+        "group": "student",
+        "rows": 470,
+        "base_rate_pct": 43.19,
+        "reportable": true,
+        "lift": 1.279,
+        "recall": 0.7488
+      },
+      {
+        "group": "services",
+        "rows": 364,
+        "base_rate_pct": 40.93,
+        "reportable": true,
+        "lift": 1.6043,
+        "recall": 0.6242
+      },
+      {
+        "group": "unemployed",
+        "rows": 228,
+        "base_rate_pct": 50.0,
+        "reportable": true,
+        "lift": 1.1983,
+        "recall": 0.7719
+      },
+      {
+        "group": "self-employed",
+        "rows": 204,
+        "base_rate_pct": 40.69,
+        "reportable": true,
+        "lift": 1.5026,
+        "recall": 0.7108
+      },
+      {
+        "group": "housemaid",
+        "rows": 174,
+        "base_rate_pct": 33.91,
+        "reportable": true,
+        "lift": 1.4102,
+        "recall": 0.5085
+      },
+      {
+        "group": "entrepreneur",
+        "rows": 115,
+        "base_rate_pct": 33.04,
+        "reportable": true,
+        "lift": 1.0428,
+        "recall": 0.4737
+      },
+      {
+        "group": "unknown",
+        "rows": 59,
+        "base_rate_pct": 28.81,
+        "reportable": true,
+        "lift": 1.8446,
+        "recall": 0.7059
+      }
+    ],
+    "marital": [
+      {
+        "group": "married",
+        "rows": 3382,
+        "base_rate_pct": 40.8,
+        "reportable": true,
+        "lift": 1.2565,
+        "recall": 0.6428
+      },
+      {
+        "group": "single",
+        "rows": 2494,
+        "base_rate_pct": 40.26,
+        "reportable": true,
+        "lift": 1.3145,
+        "recall": 0.755
+      },
+      {
+        "group": "divorced",
+        "rows": 602,
+        "base_rate_pct": 42.03,
+        "reportable": true,
+        "lift": 1.3915,
+        "recall": 0.7668
+      }
+    ],
+    "education": [
+      {
+        "group": "secondary",
+        "rows": 2872,
+        "base_rate_pct": 40.15,
+        "reportable": true,
+        "lift": 1.3147,
+        "recall": 0.6565
+      },
+      {
+        "group": "tertiary",
+        "rows": 2521,
+        "base_rate_pct": 42.36,
+        "reportable": true,
+        "lift": 1.2725,
+        "recall": 0.7556
+      },
+      {
+        "group": "primary",
+        "rows": 704,
+        "base_rate_pct": 35.23,
+        "reportable": true,
+        "lift": 1.2456,
+        "recall": 0.6694
+      },
+      {
+        "group": "unknown",
+        "rows": 381,
+        "base_rate_pct": 44.09,
+        "reportable": true,
+        "lift": 1.3336,
+        "recall": 0.6488
+      }
+    ]
+  },
+  "population_audit": {
+    "source_rows": 45211,
+    "rows_in_train": 31671,
+    "rows_in_validation": 7062,
+    "rows_held_out_for_test": 6478,
+    "held_out_dropped_for_unknown_category": 0,
+    "held_out_served_by_model": 5899,
+    "held_out_served_by_fallback": 579,
+    "held_out_scored_in_headline_metric": 6478,
+    "of_those_contacted_at_threshold": 3800,
+    "reconciles": true,
+    "headline_metric_covers": "all held-out rows, including those served by the fallback path",
+    "headline_metric_excludes": "nothing; no test row is dropped, and unknown-category rows are scored by the fallback and counted"
+  }
+}

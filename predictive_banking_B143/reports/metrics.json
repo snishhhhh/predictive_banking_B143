@@ -1,0 +1,652 @@
+{
+  "generated_at": "2026-12-18T02:36:11+00:00",
+  "artifact_id": "667cd4d0a9cd",
+  "split_manifest": {
+    "source_rows": 45211,
+    "partition_rows_total": 45211,
+    "reconciles": true,
+    "duplicate_rows": 0,
+    "span": {
+      "start": "2008-05-05",
+      "end": "2010-11-17",
+      "months": 30
+    },
+    "partitions": [
+      {
+        "partition": "train",
+        "rows": 31671,
+        "share_pct": 70.05,
+        "start": "2008-05-05",
+        "end": "2009-04-06",
+        "positives": 1845,
+        "base_rate_pct": 5.83
+      },
+      {
+        "partition": "val",
+        "rows": 7062,
+        "share_pct": 15.62,
+        "start": "2009-04-07",
+        "end": "2009-05-15",
+        "positives": 807,
+        "base_rate_pct": 11.43
+      },
+      {
+        "partition": "test",
+        "rows": 6478,
+        "share_pct": 14.33,
+        "start": "2009-05-18",
+        "end": "2010-11-17",
+        "positives": 2637,
+        "base_rate_pct": 40.71
+      }
+    ]
+  },
+  "selection": {
+    "selected": {
+      "feature_set": "full",
+      "C": 0.1,
+      "class_weight": null
+    },
+    "selected_on": "validation lift over base rate",
+    "leaderboard": [
+      {
+        "feature_set": "full",
+        "C": 0.1,
+        "class_weight": null,
+        "val_lift": 2.2737,
+        "val_pr_auc": 0.2598,
+        "val_roc_auc": 0.6702,
+        "val_rows_with_unknown": 0,
+        "features": 49
+      },
+      {
+        "feature_set": "full",
+        "C": 1.0,
+        "class_weight": null,
+        "val_lift": 2.2712,
+        "val_pr_auc": 0.2595,
+        "val_roc_auc": 0.6684,
+        "val_rows_with_unknown": 0,
+        "features": 49
+      },
+      {
+        "feature_set": "full",
+        "C": 1.0,
+        "class_weight": "balanced",
+        "val_lift": 2.1819,
+        "val_pr_auc": 0.2493,
+        "val_roc_auc": 0.6629,
+        "val_rows_with_unknown": 0,
+        "features": 49
+      },
+      {
+        "feature_set": "full",
+        "C": 0.1,
+        "class_weight": "balanced",
+        "val_lift": 2.1662,
+        "val_pr_auc": 0.2475,
+        "val_roc_auc": 0.6638,
+        "val_rows_with_unknown": 0,
+        "features": 49
+      },
+      {
+        "feature_set": "no_calendar",
+        "C": 1.0,
+        "class_weight": null,
+        "val_lift": 2.0636,
+        "val_pr_auc": 0.2358,
+        "val_roc_auc": 0.6599,
+        "val_rows_with_unknown": 0,
+        "features": 37
+      },
+      {
+        "feature_set": "no_calendar",
+        "C": 1.0,
+        "class_weight": "balanced",
+        "val_lift": 2.0561,
+        "val_pr_auc": 0.235,
+        "val_roc_auc": 0.6605,
+        "val_rows_with_unknown": 0,
+        "features": 37
+      },
+      {
+        "feature_set": "no_calendar",
+        "C": 0.1,
+        "class_weight": null,
+        "val_lift": 2.0433,
+        "val_pr_auc": 0.2335,
+        "val_roc_auc": 0.6591,
+        "val_rows_with_unknown": 0,
+        "features": 37
+      },
+      {
+        "feature_set": "full",
+        "C": 0.01,
+        "class_weight": null,
+        "val_lift": 2.0365,
+        "val_pr_auc": 0.2327,
+        "val_roc_auc": 0.6635,
+        "val_rows_with_unknown": 0,
+        "features": 49
+      },
+      {
+        "feature_set": "no_calendar",
+        "C": 0.1,
+        "class_weight": "balanced",
+        "val_lift": 2.036,
+        "val_pr_auc": 0.2327,
+        "val_roc_auc": 0.6592,
+        "val_rows_with_unknown": 0,
+        "features": 37
+      },
+      {
+        "feature_set": "full",
+        "C": 0.01,
+        "class_weight": "balanced",
+        "val_lift": 2.0042,
+        "val_pr_auc": 0.229,
+        "val_roc_auc": 0.6637,
+        "val_rows_with_unknown": 0,
+        "features": 49
+      },
+      {
+        "feature_set": "no_calendar",
+        "C": 0.01,
+        "class_weight": null,
+        "val_lift": 1.8667,
+        "val_pr_auc": 0.2133,
+        "val_roc_auc": 0.6517,
+        "val_rows_with_unknown": 0,
+        "features": 37
+      },
+      {
+        "feature_set": "no_calendar",
+        "C": 0.01,
+        "class_weight": "balanced",
+        "val_lift": 1.8554,
+        "val_pr_auc": 0.212,
+        "val_roc_auc": 0.6515,
+        "val_rows_with_unknown": 0,
+        "features": 37
+      }
+    ],
+    "threshold_applied": 0.1,
+    "threshold_rule": "contact_cost / subscription_value",
+    "validation_f1_optimum_not_applied": {
+      "threshold": 0.13,
+      "f1": 0.3067
+    },
+    "validation_profit_optimum_not_applied": {
+      "threshold": 0.05,
+      "profit": 17080.0,
+      "break_even_threshold": 0.1,
+      "grid_size": 99
+    }
+  },
+  "test": {
+    "rows": 6478,
+    "base_rate_pct": 40.71,
+    "pr_auc": 0.525,
+    "lift_over_base_rate": 1.2897,
+    "roc_auc": 0.6282,
+    "at_threshold": {
+      "threshold": 0.1,
+      "tp": 1839,
+      "fp": 1961,
+      "fn": 798,
+      "tn": 1880,
+      "contacted": 3800,
+      "precision": 0.4839,
+      "recall": 0.6974,
+      "precision_denominator": "customers contacted",
+      "recall_denominator": "actual subscribers in the partition",
+      "gross": 147120.0,
+      "spend": 30400.0,
+      "profit": 116720.0
+    },
+    "decile_gain": [
+      {
+        "decile": 1,
+        "rows": 648,
+        "positives": 361,
+        "cumulative_positives": 361,
+        "pct_of_all_positives": 13.69,
+        "precision_in_decile": 0.5571,
+        "cumulative_lift": 1.369
+      },
+      {
+        "decile": 2,
+        "rows": 648,
+        "positives": 367,
+        "cumulative_positives": 728,
+        "pct_of_all_positives": 27.61,
+        "precision_in_decile": 0.5664,
+        "cumulative_lift": 1.38
+      },
+      {
+        "decile": 3,
+        "rows": 648,
+        "positives": 347,
+        "cumulative_positives": 1075,
+        "pct_of_all_positives": 40.77,
+        "precision_in_decile": 0.5355,
+        "cumulative_lift": 1.358
+      },
+      {
+        "decile": 4,
+        "rows": 648,
+        "positives": 302,
+        "cumulative_positives": 1377,
+        "pct_of_all_positives": 52.22,
+        "precision_in_decile": 0.466,
+        "cumulative_lift": 1.305
+      },
+      {
+        "decile": 5,
+        "rows": 648,
+        "positives": 268,
+        "cumulative_positives": 1645,
+        "pct_of_all_positives": 62.38,
+        "precision_in_decile": 0.4136,
+        "cumulative_lift": 1.247
+      },
+      {
+        "decile": 6,
+        "rows": 648,
+        "positives": 223,
+        "cumulative_positives": 1868,
+        "pct_of_all_positives": 70.84,
+        "precision_in_decile": 0.3441,
+        "cumulative_lift": 1.18
+      },
+      {
+        "decile": 7,
+        "rows": 648,
+        "positives": 200,
+        "cumulative_positives": 2068,
+        "pct_of_all_positives": 78.42,
+        "precision_in_decile": 0.3086,
+        "cumulative_lift": 1.12
+      },
+      {
+        "decile": 8,
+        "rows": 648,
+        "positives": 189,
+        "cumulative_positives": 2257,
+        "pct_of_all_positives": 85.59,
+        "precision_in_decile": 0.2917,
+        "cumulative_lift": 1.07
+      },
+      {
+        "decile": 9,
+        "rows": 647,
+        "positives": 206,
+        "cumulative_positives": 2463,
+        "pct_of_all_positives": 93.4,
+        "precision_in_decile": 0.3184,
+        "cumulative_lift": 1.038
+      },
+      {
+        "decile": 10,
+        "rows": 647,
+        "positives": 174,
+        "cumulative_positives": 2637,
+        "pct_of_all_positives": 100.0,
+        "precision_in_decile": 0.2689,
+        "cumulative_lift": 1.0
+      }
+    ],
+    "threshold_sweep": [
+      {
+        "threshold": 0.02,
+        "precision": 0.4094,
+        "recall": 0.9905,
+        "contacted": 6380,
+        "profit": 157920.0
+      },
+      {
+        "threshold": 0.04,
+        "precision": 0.4196,
+        "recall": 0.9454,
+        "contacted": 5941,
+        "profit": 151912.0
+      },
+      {
+        "threshold": 0.06,
+        "precision": 0.4353,
+        "recall": 0.8551,
+        "contacted": 5180,
+        "profit": 138960.0
+      },
+      {
+        "threshold": 0.08,
+        "precision": 0.4607,
+        "recall": 0.7698,
+        "contacted": 4406,
+        "profit": 127152.0
+      },
+      {
+        "threshold": 0.1,
+        "precision": 0.4839,
+        "recall": 0.6974,
+        "contacted": 3800,
+        "profit": 116720.0
+      },
+      {
+        "threshold": 0.12,
+        "precision": 0.5092,
+        "recall": 0.62,
+        "contacted": 3211,
+        "profit": 105112.0
+      },
+      {
+        "threshold": 0.14,
+        "precision": 0.5235,
+        "recall": 0.5484,
+        "contacted": 2762,
+        "profit": 93584.0
+      },
+      {
+        "threshold": 0.16,
+        "precision": 0.5382,
+        "recall": 0.4918,
+        "contacted": 2410,
+        "profit": 84480.0
+      },
+      {
+        "threshold": 0.18,
+        "precision": 0.5527,
+        "recall": 0.4376,
+        "contacted": 2088,
+        "profit": 75616.0
+      },
+      {
+        "threshold": 0.2,
+        "precision": 0.564,
+        "recall": 0.3929,
+        "contacted": 1837,
+        "profit": 68184.0
+      },
+      {
+        "threshold": 0.22,
+        "precision": 0.5794,
+        "recall": 0.3667,
+        "contacted": 1669,
+        "profit": 64008.0
+      },
+      {
+        "threshold": 0.24,
+        "precision": 0.5728,
+        "recall": 0.3326,
+        "contacted": 1531,
+        "profit": 57912.0
+      },
+      {
+        "threshold": 0.26,
+        "precision": 0.5718,
+        "recall": 0.314,
+        "contacted": 1448,
+        "profit": 54656.0
+      },
+      {
+        "threshold": 0.28,
+        "precision": 0.5707,
+        "recall": 0.2939,
+        "contacted": 1358,
+        "profit": 51136.0
+      },
+      {
+        "threshold": 0.3,
+        "precision": 0.5626,
+        "recall": 0.2727,
+        "contacted": 1278,
+        "profit": 47296.0
+      },
+      {
+        "threshold": 0.32,
+        "precision": 0.562,
+        "recall": 0.2545,
+        "contacted": 1194,
+        "profit": 44128.0
+      },
+      {
+        "threshold": 0.34,
+        "precision": 0.5585,
+        "recall": 0.2336,
+        "contacted": 1103,
+        "profit": 40456.0
+      },
+      {
+        "threshold": 0.36,
+        "precision": 0.5543,
+        "recall": 0.2127,
+        "contacted": 1012,
+        "profit": 36784.0
+      },
+      {
+        "threshold": 0.38,
+        "precision": 0.5554,
+        "recall": 0.1976,
+        "contacted": 938,
+        "profit": 34176.0
+      },
+      {
+        "threshold": 0.4,
+        "precision": 0.5537,
+        "recall": 0.1797,
+        "contacted": 856,
+        "profit": 31072.0
+      },
+      {
+        "threshold": 0.42,
+        "precision": 0.5643,
+        "recall": 0.168,
+        "contacted": 785,
+        "profit": 29160.0
+      },
+      {
+        "threshold": 0.44,
+        "precision": 0.5608,
+        "recall": 0.1521,
+        "contacted": 715,
+        "profit": 26360.0
+      },
+      {
+        "threshold": 0.46,
+        "precision": 0.5585,
+        "recall": 0.1377,
+        "contacted": 650,
+        "profit": 23840.0
+      },
+      {
+        "threshold": 0.48,
+        "precision": 0.5538,
+        "recall": 0.1229,
+        "contacted": 585,
+        "profit": 21240.0
+      },
+      {
+        "threshold": 0.5,
+        "precision": 0.5564,
+        "recall": 0.1104,
+        "contacted": 523,
+        "profit": 19096.0
+      },
+      {
+        "threshold": 0.52,
+        "precision": 0.5556,
+        "recall": 0.0967,
+        "contacted": 459,
+        "profit": 16728.0
+      },
+      {
+        "threshold": 0.54,
+        "precision": 0.568,
+        "recall": 0.0903,
+        "contacted": 419,
+        "profit": 15688.0
+      },
+      {
+        "threshold": 0.56,
+        "precision": 0.5811,
+        "recall": 0.0815,
+        "contacted": 370,
+        "profit": 14240.0
+      },
+      {
+        "threshold": 0.58,
+        "precision": 0.6171,
+        "recall": 0.0739,
+        "contacted": 316,
+        "profit": 13072.0
+      },
+      {
+        "threshold": 0.6,
+        "precision": 0.6187,
+        "recall": 0.0652,
+        "contacted": 278,
+        "profit": 11536.0
+      },
+      {
+        "threshold": 0.62,
+        "precision": 0.6555,
+        "recall": 0.0592,
+        "contacted": 238,
+        "profit": 10576.0
+      },
+      {
+        "threshold": 0.64,
+        "precision": 0.6651,
+        "recall": 0.0535,
+        "contacted": 212,
+        "profit": 9584.0
+      },
+      {
+        "threshold": 0.66,
+        "precision": 0.7065,
+        "recall": 0.0493,
+        "contacted": 184,
+        "profit": 8928.0
+      },
+      {
+        "threshold": 0.68,
+        "precision": 0.7246,
+        "recall": 0.0459,
+        "contacted": 167,
+        "profit": 8344.0
+      },
+      {
+        "threshold": 0.7,
+        "precision": 0.7483,
+        "recall": 0.0417,
+        "contacted": 147,
+        "profit": 7624.0
+      },
+      {
+        "threshold": 0.72,
+        "precision": 0.7394,
+        "recall": 0.0398,
+        "contacted": 142,
+        "profit": 7264.0
+      },
+      {
+        "threshold": 0.74,
+        "precision": 0.7381,
+        "recall": 0.0353,
+        "contacted": 126,
+        "profit": 6432.0
+      },
+      {
+        "threshold": 0.76,
+        "precision": 0.7414,
+        "recall": 0.0326,
+        "contacted": 116,
+        "profit": 5952.0
+      },
+      {
+        "threshold": 0.78,
+        "precision": 0.7209,
+        "recall": 0.0235,
+        "contacted": 86,
+        "profit": 4272.0
+      },
+      {
+        "threshold": 0.8,
+        "precision": 0.7258,
+        "recall": 0.0171,
+        "contacted": 62,
+        "profit": 3104.0
+      },
+      {
+        "threshold": 0.82,
+        "precision": 0.7451,
+        "recall": 0.0144,
+        "contacted": 51,
+        "profit": 2632.0
+      },
+      {
+        "threshold": 0.84,
+        "precision": 0.75,
+        "recall": 0.008,
+        "contacted": 28,
+        "profit": 1456.0
+      },
+      {
+        "threshold": 0.86,
+        "precision": 0.7,
+        "recall": 0.0027,
+        "contacted": 10,
+        "profit": 480.0
+      },
+      {
+        "threshold": 0.88,
+        "precision": 0.5,
+        "recall": 0.0004,
+        "contacted": 2,
+        "profit": 64.0
+      },
+      {
+        "threshold": 0.9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "contacted": 0,
+        "profit": 0.0
+      },
+      {
+        "threshold": 0.92,
+        "precision": 0.0,
+        "recall": 0.0,
+        "contacted": 0,
+        "profit": 0.0
+      },
+      {
+        "threshold": 0.94,
+        "precision": 0.0,
+        "recall": 0.0,
+        "contacted": 0,
+        "profit": 0.0
+      },
+      {
+        "threshold": 0.96,
+        "precision": 0.0,
+        "recall": 0.0,
+        "contacted": 0,
+        "profit": 0.0
+      },
+      {
+        "threshold": 0.98,
+        "precision": 0.0,
+        "recall": 0.0,
+        "contacted": 0,
+        "profit": 0.0
+      }
+    ],
+    "rows_served_by_model": 5899,
+    "rows_on_fallback_path": 579,
+    "fallback_pct_of_test": 8.94
+  },
+  "economics": {
+    "contact_cost": 8.0,
+    "subscription_value": 80.0
+  }
+}
